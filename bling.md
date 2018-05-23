@@ -1,0 +1,1 @@
+LED RGB strip, waterproof, rated to 80C: https://www.sparkfun.com/products/12023
