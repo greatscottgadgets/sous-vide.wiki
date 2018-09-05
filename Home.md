@@ -4,17 +4,29 @@ It's a great place to find some of the specs for our set-up. Here's everything y
 ## The List: ##
 
 **Cooler**
+
 **Bucket heater**
+
 **Basket**
+
 **GreatFET**
+
 **Temperature sensor**
+
 **LCD screen**
+
 **Jasmine**
+
 **Daffodil**
+
 **Pump**
+
 **Hose**
+
 **Hinge**
+
 **Pelican case**
+
 **IoT Relay**
 
 
