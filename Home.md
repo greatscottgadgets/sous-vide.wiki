@@ -11,9 +11,9 @@ It's a great place to find some of the specs for our set-up. Here's everything y
 
 [**GreatFET**](https://greatscottgadgets.com/greatfet/)
 
-**Temperature sensor**
+[**Temperature sensor**](https://www.sparkfun.com/products/11050)
 
-**LCD screen**
+[**LCD screen**](https://www.sparkfun.com/products/9052)
 
 **Jasmine**
 
@@ -27,7 +27,7 @@ It's a great place to find some of the specs for our set-up. Here's everything y
 
 **Pelican case**
 
-**IoT Relay**
+[**IoT Relay**](https://www.sparkfun.com/products/14236)
 
 
 ## Coolers ##
