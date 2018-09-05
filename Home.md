@@ -3,15 +3,13 @@ It's a great place to find some of the specs for our set-up. Here's everything y
 
 ## The List: ##
 
-[**Cooler**](https://www.walmart.com/ip/Coleman-52-Quart-Xtreme-5-Day-Heavy-Duty-Cooler-Blue/21721549?wmlspartner=wlpa&selectedSellerId=0&adid=22222222227015902651&wl0=&wl1=g&wl2=c&wl3=40969584872&wl4=pla-78912664592&wl5=9028841&wl6=&wl7=&wl8=&wl9=pla&wl10=8175035&wl11=online&wl12=21721549&wl13=&veh=sem)
-
-[Cooler](https://www.walmart.com/ip/Coleman-52-Quart-Xtreme-5-Day-Heavy-Duty-Cooler-Blue/21721549?wmlspartner=wlpa&selectedSellerId=0&adid=22222222227015902651&wl0=&wl1=g&wl2=c&wl3=40969584872&wl4=pla-78912664592&wl5=9028841&wl6=&wl7=&wl8=&wl9=pla&wl10=8175035&wl11=online&wl12=21721549&wl13=&veh=sem)
+**Cooler**
 
 **Bucket heater**
 
 **Basket**
 
-**GreatFET**
+[**GreatFET**](https://greatscottgadgets.com/greatfet/)
 
 **Temperature sensor**
 
