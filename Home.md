@@ -3,7 +3,20 @@ It's a great place to find some of the specs for our set-up. Here's everything y
 
 ## The List: ##
 
-(ADD THE LIST)
+**Cooler**
+**Bucket heater**
+**Basket**
+**GreatFET**
+**Temperature sensor**
+**LCD screen**
+**Jasmine**
+**Daffodil**
+**Pump**
+**Hose**
+**Hinge**
+**Pelican case**
+**IoT Relay**
+
 
 ## Coolers ##
 We used 2 70 quart coolers for the cooking the creme brulees. The cooking process only requires one cooler, but the creme brulees need to be cooled after they are cooked. The second cooler was for cooling and remained unmodified. Any cooler should work, but here is a link to the ones that we used: [https://www.coleman.com/70-quart-xtreme-cooler/3000001836.html](https://www.coleman.com/70-quart-xtreme-cooler/3000001836.html)
