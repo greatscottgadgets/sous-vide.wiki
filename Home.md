@@ -23,7 +23,7 @@ It's a great place to find some of the specs for our set-up. Here's everything y
 
 [**Hose**](https://www.homedepot.com/p/Premium-5-8-in-Dia-x-50-ft-Commercial-Grade-Rubber-Red-Hot-Water-Hose-20258070/100580705)
 
-**Hinge**
+[**Hinge**](https://www.homedepot.com/p/Everbilt-1-in-Zinc-Plated-Non-Removable-Pin-Narrow-Utility-Hinges-2-Pack-15161/202034166)
 
 [**Pelican case**](https://www.amazon.com/Pelican-1010-Micro-Yellow-Clear/dp/B001PYST9Y)
 
