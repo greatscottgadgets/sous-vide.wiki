@@ -65,4 +65,4 @@ We cut [expanded aluminum](https://www.grainger.com/category/aluminum-expanded-s
 
 ## Handles ## 
 
-We 3D printed some handles to make it easier to pull the baskets out of the water whenever a cook finished.
+Handles are optional but they do make it easier to pull the baskets out of the hot water. We bent **(aluminum rods?)** and 3D printed some grips for this.
