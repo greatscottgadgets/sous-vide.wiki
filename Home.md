@@ -31,7 +31,7 @@ It's a great place to find some of the specs for our set-up. Here's everything y
 
 
 ## Coolers ##
-We used 2 70 quart coolers for the cooking the creme brulees. The cooking process only requires one cooler, but the creme brulees need to be cooled after they are cooked. The second cooler was for cooling and remained unmodified. Any cooler should work, but here is a link to the ones that we used: [https://www.coleman.com/70-quart-xtreme-cooler/3000001836.html](https://www.coleman.com/70-quart-xtreme-cooler/3000001836.html)
+We used 2 70 quart coolers for the cooking the creme brulees. The cooking process only requires one cooler, but the creme brulees need to be cooled after they are cooked. The second cooler was for cooling and remained unmodified. Any cooler should work, but here we used a [52 quart cooler](https://www.walmart.com/ip/Coleman-52-Quart-Xtreme-5-Day-Heavy-Duty-Cooler-Blue/21721549)
 
 ### Modifying the Cooler ###
 
