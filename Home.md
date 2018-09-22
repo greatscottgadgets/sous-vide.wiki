@@ -3,9 +3,9 @@ It's a great place to find some of the specs for our set-up. Here's everything y
 
 ## The List: ##
 
-**Cooler**
+[**Cooler**](https://www.walmart.com/ip/Coleman-52-Quart-Xtreme-5-Day-Heavy-Duty-Cooler-Blue/21721549)
 
-**Bucket heater**
+[**Bucket heater**](https://www.amazon.com/Precision-Premier-Line-742G-Submersible/dp/B000BDB4UG/ref=pd_lpo_vtph_199_bs_lp_t_1?_encoding=UTF8&psc=1&refRID=2K1MSHWY320AMBCV9F61)
 
 **Basket**
 
@@ -19,13 +19,13 @@ It's a great place to find some of the specs for our set-up. Here's everything y
 
 **Daffodil**
 
-**Pump**
+[**Pump**](https://www.amazon.com/EnPoint-Brushless-Circulation-Discharge-Mattress/dp/B071CFZXL2)
 
-**Hose**
+[**Hose**[(https://www.homedepot.com/p/Premium-5-8-in-Dia-x-50-ft-Commercial-Grade-Rubber-Red-Hot-Water-Hose-20258070/100580705)
 
 **Hinge**
 
-**Pelican case**
+[**Pelican case**](https://www.amazon.com/Pelican-1010-Micro-Yellow-Clear/dp/B001PYST9Y)
 
 [**IoT Relay**](https://www.sparkfun.com/products/14236)
 
