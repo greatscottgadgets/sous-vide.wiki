@@ -1,3 +1,7 @@
+# TO DO # 
+* Add links for Jasmine and Daffodil
+* Add pictures
+
 Welcome to the sous-vide wiki!
 It's a great place to find some of the specs for our set-up. Here's everything you need to make your very own medium batch creme brulee sous-vide cooker:
 
@@ -66,7 +70,3 @@ We cut [expanded aluminum](https://www.grainger.com/category/aluminum-expanded-s
 ## Handles ## 
 
 Handles are optional but they do make it easier to pull the baskets out of the hot water. We bent **(aluminum rods?)** and 3D printed some grips for this.
-
-# TODO # 
-* Add links for Jasmine and Daffodil
-* Add pictures
