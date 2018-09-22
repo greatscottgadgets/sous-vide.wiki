@@ -1,6 +1,7 @@
 # TO DO # 
 * Add links for Jasmine and Daffodil
 * Add pictures
+* Elaborate on handles and baskets?
 
 Welcome to the sous-vide wiki!
 It's a great place to find some of the specs for our set-up. Here's everything you need to make your very own medium batch creme brulee sous-vide cooker:
