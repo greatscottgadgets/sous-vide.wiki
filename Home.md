@@ -21,7 +21,7 @@ It's a great place to find some of the specs for our set-up. Here's everything y
 
 [**Pump**](https://www.amazon.com/EnPoint-Brushless-Circulation-Discharge-Mattress/dp/B071CFZXL2)
 
-[**Hose**[(https://www.homedepot.com/p/Premium-5-8-in-Dia-x-50-ft-Commercial-Grade-Rubber-Red-Hot-Water-Hose-20258070/100580705)
+[**Hose**](https://www.homedepot.com/p/Premium-5-8-in-Dia-x-50-ft-Commercial-Grade-Rubber-Red-Hot-Water-Hose-20258070/100580705)
 
 **Hinge**
 
