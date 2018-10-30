@@ -1,5 +1,4 @@
 # TO DO # 
-* Add links for Jasmine and Daffodil
 * Add pictures
 * Elaborate on handles and baskets?
 
@@ -20,9 +19,9 @@ It's a great place to find some of the specs for our set-up. Here's everything y
 
 [**LCD screen**](https://www.sparkfun.com/products/9052)
 
-**Jasmine**
+[**Jasmine**](https://github.com/greatscottgadgets/greatfet-hardware/tree/master/jasmine)
 
-**Daffodil**
+[**Daffodil**](https://github.com/greatscottgadgets/greatfet-hardware/tree/master/daffodil)
 
 [**Pump**](https://www.amazon.com/EnPoint-Brushless-Circulation-Discharge-Mattress/dp/B071CFZXL2)
 
