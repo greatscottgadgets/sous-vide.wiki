@@ -35,7 +35,7 @@ It's a great place to find some of the specs for our set-up. Here's everything y
 
 
 ## Coolers ##
-We used 2 52 quart coolers for the cooking the creme brulees. The cooking process only requires one cooler, but the creme brulees need to be cooled after they are cooked. The second cooler was for cooling and remained unmodified. Any cooler should work, but here we used a [52 quart cooler](https://www.walmart.com/ip/Coleman-52-Quart-Xtreme-5-Day-Heavy-Duty-Cooler-Blue/21721549)
+We used 2, 52 quart coolers for the cooking the creme brulees. The cooking process only requires one cooler, but the creme brulees need to be cooled after they are cooked. The second cooler was for cooling and remained unmodified. Any cooler should work, but here we used a [52 quart cooler](https://www.walmart.com/ip/Coleman-52-Quart-Xtreme-5-Day-Heavy-Duty-Cooler-Blue/21721549)
 
 ### Modifying the Cooler ###
 
@@ -65,7 +65,9 @@ The baskets that we made to get the jars of custard in and out of the coolers we
 
 dimensions: 28 cm L x 28 cm H x 15.5 cm W
 
-We cut [expanded aluminum](https://www.grainger.com/category/aluminum-expanded-sheets/aluminum/raw-materials/ecatalog/N-gd7Z1z0nrtiZ1z0o3qo?okey=Expanded+Sheet%2CRsd%2CAl%2C4+x4+ft%2C3%2F4-%230.051&mkey=Aluminum+Expanded+Sheets+Aluminum+Material+4+ft.+Length+&refineSearchString=Expanded+Sheet%2CRsd%2CAl%2C4+x4+ft%2C3%2F4-%230.051&nls_boost_words=0.75+numbersign+0.051+x+4&NLSCM=4&EndecaKeyword=Aluminum+Expanded+Sheets&searchBar=true&searchRedirect=Expanded+Sheet%2CRsd%2CAl%2C4+x4+ft%2C3%2F4-%230.051&sst=subset)
+We cut [expanded aluminum](https://www.grainger.com/category/aluminum-expanded-sheets/aluminum/raw-materials/ecatalog/N-gd7Z1z0nrtiZ1z0o3qo?okey=Expanded+Sheet%2CRsd%2CAl%2C4+x4+ft%2C3%2F4-%230.051&mkey=Aluminum+Expanded+Sheets+Aluminum+Material+4+ft.+Length+&refineSearchString=Expanded+Sheet%2CRsd%2CAl%2C4+x4+ft%2C3%2F4-%230.051&nls_boost_words=0.75+numbersign+0.051+x+4&NLSCM=4&EndecaKeyword=Aluminum+Expanded+Sheets&searchBar=true&searchRedirect=Expanded+Sheet%2CRsd%2CAl%2C4+x4+ft%2C3%2F4-%230.051&sst=subset) with tin snips, and then folded them into baskets. We then secured them with zip ties that had a temperature rating just above our max cook temp.(85 C).
+
+
 
 ## Handles ## 
 
