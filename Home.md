@@ -71,4 +71,4 @@ We cut [expanded aluminum](https://www.grainger.com/category/aluminum-expanded-s
 
 ## Handles ## 
 
-Handles are optional but they do make it easier to pull the baskets out of the hot water. We bent **(aluminum rods?)** and 3D printed some grips for this.
+Handles are optional but they do make it easier to pull the baskets out of the hot water. We bent 3/16" x 36" round stock and 3D printed some grips for this.
