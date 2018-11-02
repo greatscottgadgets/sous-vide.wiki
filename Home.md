@@ -39,7 +39,7 @@ We used 2, 52 quart coolers for the cooking the creme brulees. The cooking proce
 
 ### Modifying the Cooler ###
 
-(ADD PICTURES)
+(https://github.com/greatscottgadgets/sous-vide/blob/master/pics/IMG_3403.JPG)
 
 We liked the bucket heaters we had found and wanted to continue using them for our heat source. The problem was that they are taller than the inside of the cooler. We would need to cut an opening for them to stick out of the cooler. Since they would be sticking out of the top of the cooler, we would also need to cut the lid into two pieces. This would allow us to access the inside of the cooler without disturbing the heaters. 
 
