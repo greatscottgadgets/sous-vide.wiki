@@ -3,7 +3,7 @@
 * Elaborate on handles and baskets?
 
 Welcome to the sous-vide wiki!
-It's a great place to find some of the specs for our set-up. Here's everything you need to make your very own medium batch creme brulee sous-vide cooker:
+It's a great place to find some of the specs for our set-up. If you haven't already done so, start with our [blog post](https://www.greatscottgadgets.com/) for more details about what happened at Toorcamp. Here's everything you need to make your very own medium batch creme brulee sous-vide cooker:
 
 ## The List: ##
 
