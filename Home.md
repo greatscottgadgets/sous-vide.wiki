@@ -32,8 +32,3 @@ It's a great place to find some of the specs for our set-up. Here's everything y
 [**Pelican case**](https://www.amazon.com/Pelican-1010-Micro-Yellow-Clear/dp/B001PYST9Y)
 
 [**IoT Relay**](https://www.sparkfun.com/products/14236)
-
-
-## Handles ## 
-
-Handles are optional but they do make it easier to pull the baskets out of the hot water. We bent 3/16" x 36" round stock and 3D printed some grips for this.
