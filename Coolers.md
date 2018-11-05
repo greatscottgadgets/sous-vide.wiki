@@ -1,4 +1,3 @@
-## Coolers ##
 We used 2, 52 quart coolers for the cooking the creme brulees. The cooking process only requires one cooler, but the creme brulees need to be cooled after they are cooked. The second cooler was for cooling and remained unmodified. Any cooler should work, but here we used a [52 quart cooler](https://www.walmart.com/ip/Coleman-52-Quart-Xtreme-5-Day-Heavy-Duty-Cooler-Blue/21721549)
 
 ### Modifying the Cooler ###
