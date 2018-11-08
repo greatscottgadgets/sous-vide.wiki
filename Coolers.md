@@ -8,6 +8,8 @@ We liked the bucket heaters we had found and wanted to continue using them for o
 
 We started by removing the lid. We then cut a hole between the two cup holders on one side of the lid. (I can't justify it, but the end opposite the cooler drain seemed like the better choice.) 
 
+![lid-mod-1](https://github.com/greatscottgadgets/sous-vide/blob/master/pics/IMG_3319.JPG)
+
 The dimensions of the hole are **6 1/4 in. (16 cm) x 2 in. (5 cm)**
 
 And the edge of the hole is roughly **3 in. (7.5 cm)** from the edge of the lid.
