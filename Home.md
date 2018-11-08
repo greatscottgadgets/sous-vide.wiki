@@ -1,3 +1,5 @@
+![brulee_logo](https://github.com/greatscottgadgets/sous-vide/blob/master/pics/IMG_3453.JPG)
+
 # TO DO # 
 * Add pictures
 * Elaborate on handles and baskets?
