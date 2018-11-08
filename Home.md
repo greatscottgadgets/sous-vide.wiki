@@ -1,9 +1,5 @@
 ![brulee_logo](https://github.com/greatscottgadgets/sous-vide/blob/master/pics/IMG_3453.JPG)
 
-# TO DO # 
-* Add pictures
-* Elaborate on handles and baskets?
-
 Welcome to the sous-vide wiki!
 It's a great place to find some of the specs for our set-up. If you haven't already done so, start with our [blog post](https://www.greatscottgadgets.com/) for more details about what happened at Toorcamp. 
 
