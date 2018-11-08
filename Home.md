@@ -9,7 +9,7 @@ It's a great place to find some of the specs for our set-up. If you haven't alre
 
 
 
-[**Cooler**](https://www.walmart.com/ip/Coleman-52-Quart-Xtreme-5-Day-Heavy-Duty-Cooler-Blue/21721549)
+[**Cooler**](https://github.com/greatscottgadgets/sous-vide/wiki/Coolers)
 
 [**Bucket heaters**](https://www.amazon.com/Precision-Premier-Line-742G-Submersible/dp/B000BDB4UG/ref=pd_lpo_vtph_199_bs_lp_t_1?_encoding=UTF8&psc=1&refRID=2K1MSHWY320AMBCV9F61)
 
