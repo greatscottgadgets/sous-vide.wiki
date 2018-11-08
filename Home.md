@@ -9,7 +9,7 @@ It's a great place to find some of the specs for our set-up. If you haven't alre
 
 ### Here's everything you need to make your very own medium batch creme brulee sous-vide cooker: ###
 
-
+![cooking_setup](https://github.com/greatscottgadgets/sous-vide/blob/master/pics/cook_setup.jpeg)
 
 [**Coolers**](https://github.com/greatscottgadgets/sous-vide/wiki/Coolers)
 
