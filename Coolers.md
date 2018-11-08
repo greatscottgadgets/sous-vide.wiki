@@ -20,6 +20,8 @@ After our initial cuts, we re-assembled the cooler and we noticed that ther woul
 
 We then used foil tape to seal the foam where we had made our cuts, and (_optional_) then rubberized the foil tape to help keep moisture out of the foam.
 
+![lid_cut](https://github.com/greatscottgadgets/sous-vide/blob/master/pics/IMG_3328.JPG)
+
 The final step was to reattach the lid to the cooler. This required adding a couple of hinges. Since the smaller part of the lid would not be opened and closed as much we decided that the single existing hinge would suffice, but the larger side would definitely require re-enforcing. We added one 2 in. hinge, but it was not enough. When we added the second 2 in. hinge, we also decide to use small sheet metal screws instead of the ones that came with the hinge. Sheet metal screws tend to have a more aggressive thread and have proved to hold up better.
 
 Now the cooking cooler is ready.  
