@@ -11,9 +11,9 @@ It's a great place to find some of the specs for our set-up. If you haven't alre
 
 [**Cooler**](https://www.walmart.com/ip/Coleman-52-Quart-Xtreme-5-Day-Heavy-Duty-Cooler-Blue/21721549)
 
-[**Bucket heater**](https://www.amazon.com/Precision-Premier-Line-742G-Submersible/dp/B000BDB4UG/ref=pd_lpo_vtph_199_bs_lp_t_1?_encoding=UTF8&psc=1&refRID=2K1MSHWY320AMBCV9F61)
+[**Bucket heaters**](https://www.amazon.com/Precision-Premier-Line-742G-Submersible/dp/B000BDB4UG/ref=pd_lpo_vtph_199_bs_lp_t_1?_encoding=UTF8&psc=1&refRID=2K1MSHWY320AMBCV9F61)
 
-[**Basket**](https://www.grainger.com/category/aluminum-expanded-sheets/aluminum/raw-materials/ecatalog/N-gd7Z1z0nrtiZ1z0o3qo?okey=Expanded+Sheet%2CRsd%2CAl%2C4+x4+ft%2C3%2F4-%230.051&mkey=Aluminum+Expanded+Sheets+Aluminum+Material+4+ft.+Length+&refineSearchString=Expanded+Sheet%2CRsd%2CAl%2C4+x4+ft%2C3%2F4-%230.051&nls_boost_words=0.75+numbersign+0.051+x+4&NLSCM=4&EndecaKeyword=Aluminum+Expanded+Sheets&searchBar=true&searchRedirect=Expanded+Sheet%2CRsd%2CAl%2C4+x4+ft%2C3%2F4-%230.051&sst=subset)
+[**Baskets**](https://github.com/greatscottgadgets/sous-vide/wiki/baskets)
 
 [**GreatFET**](https://greatscottgadgets.com/greatfet/)
 
@@ -27,9 +27,9 @@ It's a great place to find some of the specs for our set-up. If you haven't alre
 
 [**Pump**](https://www.amazon.com/EnPoint-Brushless-Circulation-Discharge-Mattress/dp/B071CFZXL2)
 
-[**Hose**](https://www.homedepot.com/p/Premium-5-8-in-Dia-x-50-ft-Commercial-Grade-Rubber-Red-Hot-Water-Hose-20258070/100580705)
+[**Hoses**](https://www.homedepot.com/p/Premium-5-8-in-Dia-x-50-ft-Commercial-Grade-Rubber-Red-Hot-Water-Hose-20258070/100580705)
 
-[**Hinge**](https://www.homedepot.com/p/Everbilt-1-in-Zinc-Plated-Non-Removable-Pin-Narrow-Utility-Hinges-2-Pack-15161/202034166)
+[**Hinges**](https://www.homedepot.com/p/Everbilt-1-in-Zinc-Plated-Non-Removable-Pin-Narrow-Utility-Hinges-2-Pack-15161/202034166)
 
 [**Pelican case**](https://www.amazon.com/Pelican-1010-Micro-Yellow-Clear/dp/B001PYST9Y)
 
